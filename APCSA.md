@@ -139,7 +139,7 @@ Let’s build something great together.
 
 ---
 
-  - 考试时间：Wed, May 15, 2026
+  - 考试时间：Wed, May 15, 2027
   - [课堂规则](https://shishiapcs.github.io/CSA-Class-Rules/)
   - [课前需注册服务](https://shishiapcs.github.io/CSA-New-Semester/)
   - [主教材 runestone.academy](https://runestone.academy/)
