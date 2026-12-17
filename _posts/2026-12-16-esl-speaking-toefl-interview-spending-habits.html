@@ -1,0 +1,201 @@
+---
+title: "新托福口语 Spending Habits · 消费习惯四连问"
+layout: post
+categories: media
+render_with_liquid: false
+---
+<style>
+/* Spending Habits — retains the reference page’s shared ShiShi Study UI visual system. */
+.spending-interview-lab {
+ max-width:980px; margin:0 auto; color:inherit; line-height:1.72; font-size:1.01rem;
+ --si-surface:var(--study-surface); --si-surface-strong:var(--study-surface-strong);
+ --si-border:var(--study-border); --si-border-strong:var(--study-border-strong);
+ --si-shadow:var(--study-shadow); --si-radius-lg:var(--study-radius-lg);
+ --si-radius-md:var(--study-radius-md); --si-radius-sm:var(--study-radius-sm);
+}
+.spending-interview-lab * { box-sizing:border-box; }
+.spending-interview-lab h2,.spending-interview-lab h3,.spending-interview-lab h4 { color:inherit; line-height:1.33; }
+.spending-interview-lab h2 { margin:.3rem 0 1.05rem; }
+.spending-interview-lab h3 { margin:0 0 .6rem; font-size:1.15rem; }
+.spending-interview-lab p { overflow-wrap:anywhere; }
+.spending-interview-lab button { font:inherit; color:inherit; }
+.spending-interview-lab section { scroll-margin-top:1.5rem; }
+.spending-interview-lab .intro { font-size:1.06rem; }
+.spending-interview-lab .minor { font-size:.89rem; opacity:.72; line-height:1.55; }
+.spending-interview-lab .deck { margin:.45rem 0 1.1rem; }
+.spending-interview-lab .lesson-core,.spending-interview-lab .analysis-box,.spending-interview-lab .sample-box,
+.spending-interview-lab .vocab-box,.spending-interview-lab .builder-output,.spending-interview-lab .final-card,
+.spending-interview-lab .practice-box,.spending-interview-lab .question-card,.spending-interview-lab .teaching-box {
+ border:1px solid var(--si-border); border-radius:var(--si-radius-lg); background:var(--si-surface);
+}
+.spending-interview-lab .lesson-core { padding:1rem 1.15rem; margin:1.1rem 0 1.45rem; border-left:4px solid currentColor; border-radius:0 var(--si-radius-lg) var(--si-radius-lg) 0; }
+.spending-interview-lab .question-map,.spending-interview-lab .final-map { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.7rem; margin:1.15rem 0; }
+.spending-interview-lab .map-card {
+ color:inherit; text-decoration:none; display:block; min-height:128px; padding:.88rem;
+ border:1px solid var(--si-border); border-radius:var(--si-radius-lg); background:var(--si-surface);
+ transition:transform .15s ease, background .15s ease, border-color .15s ease;
+}
+.spending-interview-lab .map-card:hover { transform:translateY(-2px); border-color:var(--si-border-strong); background:var(--si-surface-strong); box-shadow:var(--si-shadow); text-decoration:none; }
+.spending-interview-lab .map-card:focus-visible,.spending-interview-lab button:focus-visible,.spending-interview-lab summary:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+.spending-interview-lab .map-q { display:block; opacity:.65; letter-spacing:.07em; font-weight:800; font-size:.78rem; }
+.spending-interview-lab .map-type { display:block; margin:.2rem 0 .38rem; font-weight:850; font-size:1.02rem; }
+.spending-interview-lab .map-formula { display:block; opacity:.76; font-size:.86rem; line-height:1.45; }
+.spending-interview-lab .section-divider { border:0; border-top:1px solid var(--si-border); margin:2.1rem 0; }
+.spending-interview-lab .eyebrow { display:flex; align-items:center; gap:.5rem; flex-wrap:wrap; margin-bottom:.7rem; }
+.spending-interview-lab .tag { border:1px solid var(--si-border); border-radius:999px; font-size:.78rem; font-weight:850; padding:.16rem .55rem; }
+.spending-interview-lab .question-card { padding:1rem 1.08rem; border-left:4px solid currentColor; border-radius:0 var(--si-radius-lg) var(--si-radius-lg) 0; margin:.8rem 0 1rem; font-size:1.05rem; font-weight:640; }
+.spending-interview-lab .formula { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin:1.05rem 0; }
+.spending-interview-lab .formula-step { display:inline-block; padding:.35rem .6rem; font-weight:780; border:1px solid var(--si-border); border-radius:var(--si-radius-sm); background:var(--si-surface); }
+.spending-interview-lab .arrow { opacity:.55; font-weight:900; }
+.spending-interview-lab .analysis-box,.spending-interview-lab .sample-box,.spending-interview-lab .vocab-box,.spending-interview-lab .teaching-box { margin:1rem 0; padding:1.1rem 1.15rem; }
+.spending-interview-lab .analysis-box p { margin:.6rem 0; }
+.spending-interview-lab .route { margin:.85rem 0; border-left:3px solid currentColor; padding:.75rem .85rem; font-weight:750; }
+.spending-interview-lab .caution { margin:.85rem 0 0; padding:.78rem .88rem; border:1px dashed var(--si-border-strong); border-radius:var(--si-radius-md); }
+.spending-interview-lab .builder { margin:1.35rem 0; }
+.spending-interview-lab .trigger-instruction { margin:.3rem 0 .75rem; }
+.spending-interview-lab .idea-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.58rem; }
+.spending-interview-lab .idea-grid.three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.spending-interview-lab .idea-card { min-width:0; min-height:92px; text-align:left; cursor:pointer; border:1px solid var(--si-border); border-radius:var(--si-radius-md); background:var(--si-surface); padding:.73rem .75rem; }
+.spending-interview-lab .idea-card b { display:block; margin:0 0 .24rem; font-weight:810; }
+.spending-interview-lab .idea-card span { display:block; font-size:.84rem; opacity:.72; line-height:1.4; }
+.spending-interview-lab .idea-card:hover { border-color:var(--si-border-strong); background:var(--si-surface-strong); }
+.spending-interview-lab .idea-card[aria-pressed='true'] { font-weight:800; border-color:currentColor; background:var(--si-surface-strong); outline:1px solid currentColor; outline-offset:-2px; }
+.spending-interview-lab .builder-output { margin-top:.75rem; padding:1rem 1.06rem; }
+.spending-interview-lab .builder-output p { margin:.38rem 0; }
+.spending-interview-lab .builder-label { font-weight:850; display:block; }
+.spending-interview-lab .logic-line { font-weight:750; opacity:.87; }
+.spending-interview-lab .spoken-line { margin-top:.6rem !important; padding-top:.5rem; border-top:1px solid var(--si-border); }
+.spending-interview-lab .time-strip { display:grid; grid-template-columns:1fr 2.5fr 1fr; gap:.4rem; margin:.75rem 0 .9rem; }
+.spending-interview-lab .time-strip div { border:1px solid var(--si-border); border-radius:var(--si-radius-sm); padding:.45rem .3rem; text-align:center; font-size:.86rem; background:var(--si-surface-strong); }
+.spending-interview-lab .time-strip strong { display:block; font-size:.98rem; }
+.spending-interview-lab .sample-header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem; margin-bottom:.6rem; }
+.spending-interview-lab .sample-header h3 { margin:0; }
+.spending-interview-lab .sample-answer { font-size:1.035rem; line-height:1.85; margin:.25rem 0; }
+.spending-interview-lab .copy-btn { border:1px solid var(--si-border); border-radius:var(--si-radius-sm); padding:.35rem .74rem; background:var(--si-surface); cursor:pointer; font-size:.85rem; min-height:38px; }
+.spending-interview-lab .copy-btn:hover { background:var(--si-surface-strong); }
+.spending-interview-lab .copy-status { min-height:1.1em; margin:.36rem 0 0; font-size:.85rem; opacity:.77; }
+.spending-interview-lab .vocab-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.32rem .95rem; margin:.25rem 0; padding-left:1.25rem; }
+.spending-interview-lab .vocab-list li { padding:0 0 .1rem; break-inside:avoid; }
+.spending-interview-lab .vocab-list strong { font-weight:810; }
+.spending-interview-lab details { margin:1.05rem 0; border:1px solid var(--si-border); border-radius:var(--si-radius-md); padding:.77rem .9rem; }
+.spending-interview-lab summary { cursor:pointer; font-weight:780; }
+.spending-interview-lab details p { margin:.6rem 0 .2rem; }
+.spending-interview-lab .top-link { display:inline-block; margin:.35rem 0; font-size:.88rem; }
+.spending-interview-lab .final-card { padding:.83rem; }
+.spending-interview-lab .final-card .num { display:inline-grid; place-items:center; width:1.8rem; height:1.8rem; border:1px solid var(--si-border-strong); border-radius:50%; margin-right:.3rem; font-weight:900; }
+.spending-interview-lab .final-card .final-formula { display:block; margin-top:.65rem; opacity:.76; font-size:.89rem; }
+.spending-interview-lab .correction-table { width:100%; border-collapse:collapse; font-size:.94rem; }
+.spending-interview-lab .correction-table th,.spending-interview-lab .correction-table td { padding:.58rem .65rem; border-bottom:1px solid var(--si-border); text-align:left; vertical-align:top; }
+.spending-interview-lab .correction-table th { font-weight:850; }
+.spending-interview-lab .correction-table tr:last-child td { border-bottom:0; }
+.spending-interview-lab .table-wrap { overflow-x:auto; }
+.spending-interview-lab .practice-box { margin-top:1rem; padding:1.05rem 1.15rem; }
+@media (max-width:760px) {
+ .spending-interview-lab .question-map,.spending-interview-lab .final-map { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .spending-interview-lab .idea-grid,.spending-interview-lab .idea-grid.three { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .spending-interview-lab .map-card { min-height:106px; }
+ .spending-interview-lab .vocab-list { grid-template-columns:1fr; }
+}
+@media (max-width:410px) {
+ .spending-interview-lab .question-map,.spending-interview-lab .final-map { gap:.45rem; }
+ .spending-interview-lab .map-card { padding:.7rem; }
+ .spending-interview-lab .map-type { font-size:.93rem; }
+ .spending-interview-lab .question-card { padding:.85rem; }
+ .spending-interview-lab .analysis-box,.spending-interview-lab .sample-box,.spending-interview-lab .vocab-box { padding:.85rem; }
+ .spending-interview-lab .time-strip { gap:.25rem; }
+}
+@media (prefers-reduced-motion:reduce) { .spending-interview-lab .map-card { transition:none; } }
+
+.spending-interview-lab { --si-surface:var(--study-surface, #fff); --si-surface-strong:var(--study-surface-strong, #f6f7f8); --si-border:var(--study-border, #d5d9df); --si-border-strong:var(--study-border-strong, #9ba4ad); --si-shadow:var(--study-shadow, 0 4px 16px rgba(0,0,0,.07)); --si-radius-lg:var(--study-radius-lg, 14px); --si-radius-md:var(--study-radius-md, 10px); --si-radius-sm:var(--study-radius-sm, 7px); }
+.spending-interview-lab .contrast-grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; margin:.85rem 0;}
+.spending-interview-lab .contrast-card {background:var(--si-surface-strong); border:1px solid var(--si-border); border-radius:var(--si-radius-md); padding:.9rem 1rem; min-width:0;}
+.spending-interview-lab .contrast-card h3 {margin:0 0 .4rem; font-size:1.04rem;}
+.spending-interview-lab .contrast-card p {margin:.35rem 0;}
+.spending-interview-lab .contrast-card .line-example {margin-top:.7rem; padding-top:.55rem; border-top:1px solid var(--si-border); font-style:italic;}
+.spending-interview-lab .sample-label {font-size:.83rem; font-weight:800; letter-spacing:.025em; opacity:.76;}
+.spending-interview-lab .sample-note {font-size:.9rem; opacity:.8; margin:.4rem 0 0;}
+.spending-interview-lab .pair-note {margin:.55rem 0 1.1rem; font-size:.91rem;}
+.spending-interview-lab .micro-points {margin:.55rem 0 .1rem; padding-left:1.25rem;}
+.spending-interview-lab .micro-points li {margin:.26rem 0;}
+.spending-interview-lab .sample-box {margin:.85rem 0;}
+.spending-interview-lab .formula-caption {font-size:.85rem; opacity:.8; margin-top:-.35rem;}
+.spending-interview-lab .focus-routes {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem;}
+.spending-interview-lab .focus-routes .route {margin:.35rem 0;}
+.spending-interview-lab .answer-length {font-size:.82rem; opacity:.72; white-space:nowrap;}
+.spending-interview-lab .practice-steps {margin:.7rem 0; padding-left:1.35rem;}
+.spending-interview-lab .practice-steps li {margin:.35rem 0;}
+.spending-interview-lab .final-card .num {vertical-align:middle;}
+.spending-interview-lab .sr-only {position:absolute!important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;}
+@media (max-width:760px) { .spending-interview-lab .contrast-grid,.spending-interview-lab .focus-routes {grid-template-columns:1fr;} }
+@media print { .spending-interview-lab .builder,.spending-interview-lab .copy-btn,.spending-interview-lab .copy-status,.spending-interview-lab .question-map,.spending-interview-lab .top-link {display:none!important;} .spending-interview-lab .sample-box,.spending-interview-lab .analysis-box,.spending-interview-lab .vocab-box,.spending-interview-lab .teaching-box {break-inside:avoid;} }
+
+.spending-interview-lab{--study-surface:#fff;--study-surface-strong:#eef5f4;--study-border:#d5e1df;--study-border-strong:#719a94;--study-radius-lg:15px;--study-radius-md:11px;--study-radius-sm:8px;--study-shadow:0 4px 15px #19372f0b;color:#183438;font-family:system-ui,sans-serif;padding:clamp(12px,3vw,32px);background:#f8faf9;border-radius:18px}
+.spending-interview-lab *{box-sizing:border-box;min-width:0}
+.spending-interview-lab h1{font:700 clamp(32px,6vw,56px)/1.1 Georgia;margin:12px 0}
+.spending-interview-lab .idea-card[aria-pressed=true],.spending-interview-lab .go{background:#165c55;color:white;border-color:#165c55}
+.spending-interview-lab .go:hover{background:#10443f}
+.spending-interview-lab .tag,.spending-interview-lab a,.spending-interview-lab .map-q{color:#10635c}
+.spending-interview-lab .sample-answer{font:1.17rem/1.75 Georgia,serif}
+.spending-interview-lab .bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.spending-interview-lab output{font:bold 1.4rem monospace;margin-right:6px}
+.spending-interview-lab .blind .study,.spending-interview-lab .recall.en{visibility:hidden}
+.spending-interview-lab .blind .study{display:none}
+.spending-interview-lab summary{cursor:pointer;font-weight:700}
+.spending-interview-lab .correction-table{overflow-wrap:anywhere}
+.spending-interview-lab .map-card{overflow-wrap:anywhere}
+.spending-interview-lab .sample-box em{font-style:normal;color:#10635c;background:#e2f4ec}
+.spending-interview-lab textarea{width:100%;padding:12px;font:inherit;color:inherit;background:white;border:1px solid #91a9a4;border-radius:9px}
+@media(max-width:540px){.spending-interview-lab .correction-table :is(td,tr){display:block}.spending-interview-lab .correction-table thead{display:none}.spending-interview-lab .correction-table td{border:0;padding:3px}.spending-interview-lab .correction-table td:nth-child(2){color:#10635c;font-weight:bold}.spending-interview-lab td:nth-child(2):before{content:'→ '}.spending-interview-lab tr{margin:15px 0}}
+@media print{.spending-interview-lab .bar,.spending-interview-lab textarea{display:none}.spending-interview-lab .blind .study{display:block;visibility:visible}.spending-interview-lab .recall.en{visibility:visible}}
+</style><div class="spending-interview-lab" id="spendingInterviewLab"><div id="map"><b class="tag">TOEFL SPEAKING　/　TAKE AN INTERVIEW</b><h1>Spending Habits</h1><p class="intro">消费习惯 · 四道采访题，八篇口语示范</p></div><div class="question-map"><a href="#q1" class="map-card"><span class="map-q">QUESTION 01</span><span class="map-type">Impulse purchases</span><span class="map-formula">买东西前会计划吗？</span></a><a href="#q2" class="map-card"><span class="map-q">QUESTION 02</span><span class="map-type">Budgeting</span><span class="map-formula">零花钱怎么分配？</span></a><a href="#q3" class="map-card"><span class="map-q">QUESTION 03</span><span class="map-type">Payment choices</span><span class="map-formula">攒够再买，还是分期付款？</span></a><a href="#q4" class="map-card"><span class="map-q">QUESTION 04</span><span class="map-type">Saving & spending</span><span class="map-formula">为未来存钱，还是享受当下？</span></a></div><div class="lesson-core"><strong>先试说，再看范文。</strong> 每题先用三个关键词组织答案，计时 45 秒试说。A 保留原口述的思路，B 展示更丰富的表达。挑一两个顺口的词块，关掉范文再讲一次。语速慢时可以省去重复的总结句。</div>
+<div class="teaching-box"><h3>同一台电脑，两道题怎么讲？</h3><div class="contrast-grid"><div class="contrast-card"><b>Q1　怎么买？</b><p class="line-example">I compare a few models because I want a laptop that will last.</p>选购前比较机型，说明你做决定的习惯。</div><div class="contrast-card"><b>Q3　怎么付？</b><p class="line-example">I'd save up for it because I don't want to worry about monthly payments.</p>选好机型后，再谈付款方式和理由。</div></div></div><hr class="section-divider"><section id="q1"><b class="tag">Q1　/　IMPULSE PURCHASES</b><h2 style="margin-top:12px">买东西前会计划吗？</h2><div class="question-card" lang="en">Thanks for joining today's interview. I'd like to ask you a few questions about spending habits. First, when you buy products, do you tend to make impulse purchases or do you carefully plan what to buy?</div><div class="formula"><span class="formula-step">Habit</span><span class="arrow">→</span><span class="formula-step">Contrast</span><span class="arrow">→</span><span class="formula-step">Reason</span></div><textarea rows="2" aria-label="Speaking notes" placeholder="写下三个英文关键词，试着连起来说（刷新后清空）"></textarea><div class="bar"><output>0:45</output><button class="copy-btn go">开始计时</button><button class="copy-btn reset">重置</button><button class="copy-btn hide">隐藏讲解与范文</button></div><p><b>自查</b>　我说清了什么情况下会改变购买习惯吗？</p><div class="study"><div class="analysis-box"><h3>如何展开</h3>先说自己的消费习惯，再用价格解释什么时候会改变做法。小额消费说一句就够了，把时间留给买电脑前会比较什么、为什么值得比较。</div><div class="builder" data-builder="q1"><h3>选一个角度，换成自己的例子</h3><div class="idea-grid"><button class="idea-card" data-key="0"><b>Laptop</b><span>笔记本电脑</span></button><button class="idea-card" data-key="1"><b>Snacks</b><span>放学买零食</span></button><button class="idea-card" data-key="2"><b>Concert tickets</b><span>演唱会门票</span></button><button class="idea-card" data-key="3"><b>Wish list</b><span>购物清单</span></button></div><div class="builder-output" aria-live="polite"><strong class="builder-label"></strong> · <span class="builder-description"></span><p class="logic-line"></p><p class="spoken-line"></p></div></div><div class="sample-box"><div class="sample-header"><h3>A · Natural & fluent</h3><span class="minor">82 words</span><button class="copy-btn" data-copy="a10">Copy answer</button></div><p class="sample-answer" lang="en" id="a10">Well, I tend to make impulse purchases, especially when the items aren't particularly expensive. That's because I can easily afford them, and they won't have much of an impact on my finances. However, when it comes to expensive purchases, like buying a laptop, I tend to weigh the pros and cons and compare different products before placing an order. Since I expect to use these products for a long time, I want to make sure I do my research before buying them.</p><div class="copy-status" role="status"></div></div><div class="sample-box"><div class="sample-header"><h3>B · More developed</h3><span class="minor">93 words</span><button class="copy-btn" data-copy="a11">Copy answer</button></div><p class="sample-answer" lang="en" id="a11">I'd say my spending habits largely depend on the price of the item. For relatively inexpensive products, I'm more inclined to buy things on impulse because those purchases won't put much of a strain on my finances. However, when it comes to major purchases, such as a laptop, I take a much more cautious approach. I usually compare different options, weigh the pros and cons, and consider their long-term value. After all, if I'm going to spend a significant amount of money on something, I want to make sure it's worth the investment.</p><div class="copy-status" role="status"></div></div><p class="pair-note"><b>对照读</b>　A 用 when it comes to 转向例外情况。B 先点明判断标准，再用 after all 解释为什么大额消费值得花时间研究。</p><div class="analysis-box"><h3>从初稿到自然表达</h3><table class="correction-table"><thead><tr><th>初稿或常见说法</th><th>试着这样说</th><th>为什么？</th></tr></thead><tbody><tr><td>the price is expensive</td><td>the price is high / the item is expensive</td><td>价格用 high，商品用 expensive。</td></tr><tr><td>withstand that expense</td><td>I can easily afford it.</td><td>说明负担得起时，用 afford 更自然。</td></tr><tr><td>influence my life too much</td><td>put a strain on my finances</td><td>明确说出对经济的影响。</td></tr></tbody></table></div><div class="vocab-box"><div class="sample-header"><h3>词块回想</h3><button class="copy-btn quiz">遮住英文</button></div><ul class="vocab-list"><li><strong class="en">make an impulse purchase</strong> — 冲动购物</li><li><strong class="en">buy something on impulse</strong> — 一时冲动买下某物</li><li><strong class="en">put a strain on my finances</strong> — 给我造成经济压力</li><li><strong class="en">weigh the pros and cons</strong> — 权衡利弊</li><li><strong class="en">do my homework</strong> — 事先做好调查</li><li><strong class="en">be worth the investment</strong> — 值得投入</li></ul></div></div><a class="top-link" href="#map">↑ 返回四题导航</a></section><hr class="section-divider"><section id="q2"><b class="tag">Q2　/　BUDGETING</b><h2 style="margin-top:12px">零花钱怎么分配？</h2><div class="question-card" lang="en">Great. Now let me ask about budgeting. Some people set a weekly or monthly budget and others do not. What is your approach to managing expenses?</div><div class="formula"><span class="formula-step">Limit</span><span class="arrow">→</span><span class="formula-step">Categories</span><span class="arrow">→</span><span class="formula-step">Flexibility</span></div><textarea rows="2" aria-label="Speaking notes" placeholder="写下三个英文关键词，试着连起来说（刷新后清空）"></textarea><div class="bar"><output>0:45</output><button class="copy-btn go">开始计时</button><button class="copy-btn reset">重置</button><button class="copy-btn hide">隐藏讲解与范文</button></div><p><b>自查</b>　听众能说出我的月预算和周预算有什么关系吗？</p><div class="study"><div class="analysis-box"><h3>如何展开</h3>把一个月的零花钱当作总额，讲清楚其中一部分怎样按周使用，另一部分留给什么。最后举例说明遇到意外开支时怎么调整。</div><div class="builder" data-builder="q2"><h3>选一个角度，换成自己的例子</h3><div class="idea-grid"><button class="idea-card" data-key="0"><b>Allowance</b><span>每月零花钱</span></button><button class="idea-card" data-key="1"><b>Books</b><span>学习开支</span></button><button class="idea-card" data-key="2"><b>Repairs</b><span>临时修车</span></button><button class="idea-card" data-key="3"><b>No fixed budget</b><span>不设固定预算</span></button></div><div class="builder-output" aria-live="polite"><strong class="builder-label"></strong> · <span class="builder-description"></span><p class="logic-line"></p><p class="spoken-line"></p></div></div><div class="sample-box"><div class="sample-header"><h3>A · Natural & fluent</h3><span class="minor">86 words</span><button class="copy-btn" data-copy="a20">Copy answer</button></div><p class="sample-answer" lang="en" id="a20">Well, I do set a monthly budget because my parents give me a fixed allowance every month, and I can't really spend more than that. I usually set a weekly budget for food and drinks, and I also set aside some money for buying books and signing up for online courses. So my approach is basically a combination of monthly budgeting and some flexibility. I try to stick to my budget, but I also leave some room for unexpected expenses, especially in case of an emergency.</p><div class="copy-status" role="status"></div></div><div class="sample-box"><div class="sample-header"><h3>B · More developed</h3><span class="minor">98 words</span><button class="copy-btn" data-copy="a21">Copy answer</button></div><p class="sample-answer" lang="en" id="a21">I take a fairly structured but flexible approach to budgeting. Since I receive a fixed monthly allowance from my parents, I need to make sure I live within my means. I usually break my monthly budget down into smaller weekly budgets to cover everyday expenses, such as food and drinks. I also allocate a portion of my allowance to educational expenses, such as buying books and enrolling in online courses. However, I don't want my budget to be overly restrictive, so I always leave some room for unexpected expenses. I think effective budgeting requires both discipline and flexibility.</p><div class="copy-status" role="status"></div></div><p class="pair-note"><b>对照读</b>　A 中的 do set 强调「我的确会做预算」。B 用 break down 把月预算拆成周预算。时间紧时，讲完 unexpected expenses 就可以收尾。</p><div class="analysis-box"><h3>从初稿到自然表达</h3><table class="correction-table"><thead><tr><th>初稿或常见说法</th><th>试着这样说</th><th>为什么？</th></tr></thead><tbody><tr><td>that much of money</td><td>that much money</td><td>much 直接修饰不可数名词 money。</td></tr><tr><td>a different part of money</td><td>a portion of my allowance</td><td>说明钱从哪里来。</td></tr><tr><td>for me, personally speaking</td><td>Personally, … / For me, …</td><td>保留一个开头即可，也可以直接回答。</td></tr></tbody></table></div><div class="vocab-box"><div class="sample-header"><h3>词块回想</h3><button class="copy-btn quiz">遮住英文</button></div><ul class="vocab-list"><li><strong class="en">live within my means</strong> — 量入为出</li><li><strong class="en">stick to a budget</strong> — 按预算花钱</li><li><strong class="en">set aside money for books</strong> — 留出买书的钱</li><li><strong class="en">allocate money to education</strong> — 拨出一笔钱用于教育</li><li><strong class="en">cover everyday expenses</strong> — 支付日常开销</li><li><strong class="en">leave room for unexpected expenses</strong> — 为意外开支留余地</li></ul></div></div><a class="top-link" href="#map">↑ 返回四题导航</a></section><hr class="section-divider"><section id="q3"><b class="tag">Q3　/　PAYMENT CHOICES</b><h2 style="margin-top:12px">攒够再买，还是分期付款？</h2><div class="question-card" lang="en">Interesting to hear your thoughts. When making an expensive purchase, some people prefer to wait and save up their money, while others prefer to have the item right away and pay for it over time. Which do you prefer and why?</div><div class="formula"><span class="formula-step">Choice</span><span class="arrow">→</span><span class="formula-step">Peace of mind</span><span class="arrow">→</span><span class="formula-step">Cost</span></div><textarea rows="2" aria-label="Speaking notes" placeholder="写下三个英文关键词，试着连起来说（刷新后清空）"></textarea><div class="bar"><output>0:45</output><button class="copy-btn go">开始计时</button><button class="copy-btn reset">重置</button><button class="copy-btn hide">隐藏讲解与范文</button></div><p><b>自查</b>　如果分期免息，我的选择会改变吗？为什么？</p><div class="study"><div class="analysis-box"><h3>如何展开</h3>先选付款方式，再区分两个理由。心理上，不用惦记下个月的账单。费用上，有利息时总价可能更高。即使分期免息，第一个理由依然成立。</div><div class="builder" data-builder="q3"><h3>选一个角度，换成自己的例子</h3><div class="idea-grid"><button class="idea-card" data-key="0"><b>Peace of mind</b><span>心理负担</span></button><button class="idea-card" data-key="1"><b>Total cost</b><span>总成本</span></button><button class="idea-card" data-key="2"><b>Urgent need</b><span>急需电脑</span></button><button class="idea-card" data-key="3"><b>Interest-free plan</b><span>免息分期</span></button></div><div class="builder-output" aria-live="polite"><strong class="builder-label"></strong> · <span class="builder-description"></span><p class="logic-line"></p><p class="spoken-line"></p></div></div><div class="sample-box"><div class="sample-header"><h3>A · Natural & fluent</h3><span class="minor">97 words</span><button class="copy-btn" data-copy="a30">Copy answer</button></div><p class="sample-answer" lang="en" id="a30">Well, I prefer to wait until I've saved up enough money and then pay for the item in full. Psychologically speaking, I feel much more comfortable knowing that I don't owe anyone money, whether it's an individual or a company. If I pay for something upfront, I don't have to worry about making payments later. Another reason is that paying in installments can involve interest charges. If I take out a loan or carry a balance on my credit card, I may end up paying more than the original price. So I'd rather wait and save up.</p><div class="copy-status" role="status"></div></div><div class="sample-box"><div class="sample-header"><h3>B · More developed</h3><span class="minor">91 words</span><button class="copy-btn" data-copy="a31">Copy answer</button></div><p class="sample-answer" lang="en" id="a31">Personally, I'd rather delay a purchase until I can afford to pay for it in full. There are two main reasons for this. First, I value the peace of mind that comes with being debt-free. Having outstanding payments hanging over my head would make me feel financially stressed. Second, financing a purchase often involves additional costs, such as interest charges or financing fees. In other words, I could end up paying considerably more than the original price. For these reasons, I'm willing to delay gratification rather than take on unnecessary debt.</p><div class="copy-status" role="status"></div></div><p class="pair-note"><b>对照读</b>　A 用 owe 直说欠钱。B 用 hanging over my head 表达「这件事一直压在心头」。有些分期免息，所以说 can involve 或 could end up 更准确。</p><div class="analysis-box"><h3>从初稿到自然表达</h3><table class="correction-table"><thead><tr><th>初稿或常见说法</th><th>试着这样说</th><th>为什么？</th></tr></thead><tbody><tr><td>pay with one goal</td><td>pay in one go / pay in full</td><td>in one go 强调一次付完，in full 强调付清全款。</td></tr><tr><td>own someone money</td><td>owe someone money</td><td>own 是拥有，owe 是欠。</td></tr><tr><td>there will be interest</td><td>I might have to pay interest.</td><td>付利息用 pay interest，收利息用 charge interest。</td></tr></tbody></table></div><div class="vocab-box"><div class="sample-header"><h3>词块回想</h3><button class="copy-btn quiz">遮住英文</button></div><ul class="vocab-list"><li><strong class="en">pay upfront</strong> — 预先付款</li><li><strong class="en">pay in full</strong> — 全额付清</li><li><strong class="en">pay in installments</strong> — 分期付款</li><li><strong class="en">take out a loan</strong> — 贷款</li><li><strong class="en">peace of mind</strong> — 安心</li><li><strong class="en">delay gratification</strong> — 延迟满足</li><li><strong class="en">take on debt</strong> — 承担债务</li></ul></div></div><a class="top-link" href="#map">↑ 返回四题导航</a></section><hr class="section-divider"><section id="q4"><b class="tag">Q4　/　SAVING & SPENDING</b><h2 style="margin-top:12px">为未来存钱，还是享受当下？</h2><div class="question-card" lang="en">Lastly, some people believe it is important to save as much money as possible for the future, while others feel it is better to spend more freely on things that bring satisfaction. What is your opinion and why?</div><div class="formula"><span class="formula-step">Position</span><span class="arrow">→</span><span class="formula-step">Trade-off</span><span class="arrow">→</span><span class="formula-step">Personal rule</span></div><textarea rows="2" aria-label="Speaking notes" placeholder="写下三个英文关键词，试着连起来说（刷新后清空）"></textarea><div class="bar"><output>0:45</output><button class="copy-btn go">开始计时</button><button class="copy-btn reset">重置</button><button class="copy-btn hide">隐藏讲解与范文</button></div><p><b>自查</b>　我能用一个真实的消费决定来说明自己的立场吗？</p><div class="study"><div class="analysis-box"><h3>如何展开</h3>如果你的立场是「平衡」，试着把它变成一个能执行的决定。比如每月先存一部分，再用余下的钱和朋友看电影。这样听众就知道你怎样兼顾两者。</div><div class="builder" data-builder="q4"><h3>选一个角度，换成自己的例子</h3><div class="idea-grid"><button class="idea-card" data-key="0"><b>Save first</b><span>先存后花</span></button><button class="idea-card" data-key="1"><b>Friends</b><span>朋友聚会</span></button><button class="idea-card" data-key="2"><b>Future plans</b><span>为大学做准备</span></button><button class="idea-card" data-key="3"><b>Experiences</b><span>难得的体验</span></button></div><div class="builder-output" aria-live="polite"><strong class="builder-label"></strong> · <span class="builder-description"></span><p class="logic-line"></p><p class="spoken-line"></p></div></div><div class="sample-box"><div class="sample-header"><h3>A · Natural & fluent</h3><span class="minor">99 words</span><button class="copy-btn" data-copy="a40">Copy answer</button></div><p class="sample-answer" lang="en" id="a40">Well, I have mixed feelings about this. On the one hand, I think it's important to save money for the future, especially to build a solid financial foundation for major life expenses, such as buying a house or getting married. On the other hand, I also think it's important to make good use of our money to enjoy life and have meaningful experiences. So, rather than focusing entirely on saving or spending, I believe it's important to strike a balance between the two. We should plan for the future while still allowing ourselves some flexibility to enjoy the present.</p><div class="copy-status" role="status"></div></div><div class="sample-box"><div class="sample-header"><h3>B · More developed</h3><span class="minor">107 words</span><button class="copy-btn" data-copy="a41">Copy answer</button></div><p class="sample-answer" lang="en" id="a41">I don't think saving money and enjoying life have to be mutually exclusive. On the one hand, saving consistently allows us to build financial security and prepare for major life milestones, such as buying a home or starting a family. On the other hand, being overly focused on saving can prevent us from enjoying meaningful experiences and making lasting memories. Personally, I believe the key is to strike a healthy balance between long-term financial security and present-day enjoyment. We should be financially responsible without depriving ourselves of the things that make life fulfilling. After all, money is a means to an end, not an end in itself.</p><div class="copy-status" role="status"></div></div><p class="pair-note"><b>对照读</b>　A 的 mixed feelings 表示内心有些矛盾。若立场很明确，B 的开头能直接说明两者可以兼顾。最后一句说钱是实现目标的工具。练习时也可以用自己的具体例子替换这句总结。</p><div class="analysis-box"><h3>从初稿到自然表达</h3><table class="correction-table"><thead><tr><th>初稿或常见说法</th><th>试着这样说</th><th>为什么？</th></tr></thead><tbody><tr><td>a bit of mixed feelings</td><td>I have mixed feelings about it.</td><td>mixed 已经说明感受复杂。</td></tr><tr><td>big purchases like getting married</td><td>major life milestones</td><td>结婚是人生大事，用 milestone 更合适。</td></tr><tr><td>it's important that to keep a balance</td><td>It's important to strike a balance.</td><td>用 it’s important to + 动词原形。</td></tr></tbody></table></div><div class="vocab-box"><div class="sample-header"><h3>词块回想</h3><button class="copy-btn quiz">遮住英文</button></div><ul class="vocab-list"><li><strong class="en">strike a balance between A and B</strong> — 在两者间取得平衡</li><li><strong class="en">be mutually exclusive</strong> — 互相排斥</li><li><strong class="en">build financial security</strong> — 建立经济保障</li><li><strong class="en">make lasting memories</strong> — 留下长久的回忆</li><li><strong class="en">deprive myself of something</strong> — 让自己失去享受某事的机会</li><li><strong class="en">find a middle ground</strong> — 找到折中办法</li></ul></div></div><a class="top-link" href="#map">↑ 返回四题导航</a></section><div class="practice-box"><h2>最后一轮 · 脱稿复述</h2>四题各说一次。每答完一题，勾选自己做到了的部分。<p>卡住时停顿一下，试着用 <b>For example, …</b> 补充细节，或用 <b>What I mean is …</b> 换个说法。</p><p><a href="#q1">Q1</a>　<label><input type="checkbox"> 直接回答</label>　<label><input type="checkbox"> 给出理由</label>　<label><input type="checkbox"> 说出细节</label></p><p><a href="#q2">Q2</a>　<label><input type="checkbox"> 直接回答</label>　<label><input type="checkbox"> 给出理由</label>　<label><input type="checkbox"> 说出细节</label></p><p><a href="#q3">Q3</a>　<label><input type="checkbox"> 直接回答</label>　<label><input type="checkbox"> 给出理由</label>　<label><input type="checkbox"> 说出细节</label></p><p><a href="#q4">Q4</a>　<label><input type="checkbox"> 直接回答</label>　<label><input type="checkbox"> 给出理由</label>　<label><input type="checkbox"> 说出细节</label></p></div></div><script>
+(function () {
+  'use strict';
+  const root = document.getElementById('spendingInterviewLab');
+  if (!root) return;
+  const routes = {"q1": {"0": ["Laptop", "笔记本电脑", "price → compare → years of use", "If I'm going to use a laptop every day for years, I want to compare a few models first."], "1": ["Snacks", "放学买零食", "small cost → quick choice", "If I see a new snack on my way home, I'll usually just grab it."], "2": ["Concert tickets", "演唱会门票", "limited seats → decide quickly", "I usually plan ahead, but if my favorite band announces a show, I buy tickets right away."], "3": ["Wish list", "购物清单", "save it → wait → decide", "I put things on my wish list and see if I still want them a week later."]}, "q2": {"0": ["Allowance", "每月零花钱", "monthly limit → weekly spending", "My parents give me a fixed allowance, so I work out how much I can spend each week."], "1": ["Books", "学习开支", "reserve money → spend the rest", "I set aside money for books before I decide how much I can spend on snacks."], "2": ["Repairs", "临时修车", "unexpected cost → adjust", "If I need to get my bike fixed, I cut back on eating out that week."], "3": ["No fixed budget", "不设固定预算", "track → review → adjust", "I don't set a strict budget, but I check my spending every Sunday."]}, "q3": {"0": ["Peace of mind", "心理负担", "pay once → no bills later", "Even if there's no interest, I'd rather pay in full so I don't have another bill to worry about."], "1": ["Total cost", "总成本", "interest → higher total", "If the store charges interest, I could end up paying more for the same laptop."], "2": ["Urgent need", "急需电脑", "broken laptop → schoolwork", "If my laptop broke during finals, I'd want a replacement right away so I could finish my assignments."], "3": ["Interest-free plan", "免息分期", "same total → spread the cost", "If the total price were the same, I'd prefer to spread the cost over several months."]}, "q4": {"0": ["Save first", "先存后花", "save a portion → enjoy the rest", "I put some money aside each month, and then I feel free to spend the rest on things I enjoy."], "1": ["Friends", "朋友聚会", "small expense → lasting memory", "I wouldn't skip a close friend's birthday dinner just to save a little more money."], "2": ["Future plans", "为大学做准备", "college costs → choices later", "I'd lean toward saving because having money set aside would give me more choices when I start college."], "3": ["Experiences", "难得的体验", "rare opportunity → spend now", "If I had a chance to travel with my grandparents, I'd happily spend some of my savings on that trip."]}};
+  root.querySelectorAll('[data-builder]').forEach(builder => {
+    const q = builder.dataset.builder;
+    const output = builder.querySelector('.builder-output');
+    const buttons = Array.from(builder.querySelectorAll('[data-key]'));
+    function activate(key) {
+      const info = routes[q] && routes[q][key];
+      if (!info || !output) return;
+      buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.key === key)));
+      output.querySelector('.builder-label').textContent = info[0];
+      output.querySelector('.builder-description').textContent = info[1];
+      output.querySelector('.logic-line').textContent = info[2];
+      output.querySelector('.spoken-line').textContent = info[3];
+    }
+    buttons.forEach(b => b.addEventListener('click', () => activate(b.dataset.key)));
+    if (buttons[0]) activate(buttons[0].dataset.key);
+  });
+  root.querySelectorAll('[data-copy]').forEach(button => {
+    button.addEventListener('click', async () => {
+      const target = root.querySelector('#' + button.dataset.copy);
+      const box = button.closest('.sample-box');
+      const status = box && box.querySelector('.copy-status');
+      if (!target || !status) return;
+      try {
+        await navigator.clipboard.writeText(target.textContent.trim());
+        status.textContent = '已复制英文范文';
+      } catch (e) {
+        status.textContent = '复制未获浏览器许可，请选中英文范文手动复制';
+      }
+    });
+  });
+
+root.querySelectorAll('section').forEach(s=>{
+ const get=x=>s.querySelector(x),go=get('.go'),out=get('output');
+ let time=45000,id,end;
+ function show(){out.value='0:'+String(Math.ceil(time/1000)).padStart(2,'0')}
+ function stop(){clearInterval(id);id=null}
+ function tick(){time=Math.max(0,end-Date.now());show();if(!time){stop();go.textContent='再练一次'}}
+ go.onclick=()=>{if(id){tick();stop();if(time)go.textContent='继续';return}
+ if(!time)time=45000;end=Date.now()+time;id=setInterval(tick,100);go.textContent='暂停';tick()};
+ get('.reset').onclick=()=>{stop();time=45000;show();go.textContent='开始计时'};
+ get('.hide').onclick=e=>e.target.textContent=s.classList.toggle('blind')?'显示讲解与范文':'隐藏讲解与范文';
+ get('.quiz').onclick=e=>{const hide=e.target.textContent==='遮住英文';s.querySelectorAll('.en').forEach(x=>x.classList.toggle('recall',hide));e.target.textContent=hide?'显示英文':'遮住英文'};
+});
+})();
+</script>
